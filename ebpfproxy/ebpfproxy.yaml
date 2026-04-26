@@ -1,0 +1,15 @@
+listen:
+  addr: "127.0.0.1"
+  port: 8443
+
+cgroup_path: "/sys/fs/cgroup"
+
+target_ports: [80, 443]
+
+exclusions:
+  use_builtin_private: true
+  use_builtin_local: true
+  extra_cidrs: []
+
+# host:port / ip:port / ip(ポート任意) を指定可能
+explicit_proxies: []
